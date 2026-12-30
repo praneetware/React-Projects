@@ -10,6 +10,12 @@ Follow these steps to create a form in React with Vite:
 Instead of using create-react-app, we will use Vite to quickly set up a React project. Open your terminal and run the following command:
 
 npm create vite@latest my-react-form --template react
+
+Select a framework:React
+Select a variant: Javascript
+Select a linter: ESLint
+Add DevTools: No
+
 ### Step 2. Navigate to the Project Directory:
 
 After the project is created, navigate to the project directory
